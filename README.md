@@ -16,7 +16,7 @@ Textures any untextured mesh from **one reference image**: readable text and log
 
 ### a) Recommended: ComfyUI-Easy-Install
 
-1. Install [ComfyUI-Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install) if you don't have it yet. My **[installation guide](https://go.pixel-artistry.com/Trellis2InstallationGuide)** walks you through every step.
+1. Install [ComfyUI-Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install) if you don't have it yet. My **[installation guide](https://pixel-artistry.com/Trellis2InstallationGuide)** walks you through every step.
 2. On this page: **Code → Download ZIP**.
 3. Unzip it into `ComfyUI-Easy-Install\Add-Ons\`. You get `Add-Ons\PixelArtistry-UltraTex-main\` with `Install-UltraTex.bat` inside. (The workflows are built into the installer, so the `.bat` on its own directly in `Add-Ons` works too.)
 4. Close ComfyUI.
@@ -126,7 +126,7 @@ Extra models:
 
 No. UltraTex **textures** meshes, it doesn't make them. Trellis2 / Pixal3D are optional, only for generating the mesh. Any untextured GLB, OBJ or PLY works, including your own sculpt.
 
-If you want to generate meshes too: [TRELLIS.2 Installation Guide](https://go.pixel-artistry.com/Trellis2InstallationGuide)
+If you want to generate meshes too: [TRELLIS.2 Installation Guide](https://pixel-artistry.com/Trellis2InstallationGuide)
 
 Tested on a clean ComfyUI-Easy-Install without Trellis2: [RESULT]
 
@@ -209,8 +209,8 @@ More details and fixes: [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)
 **PixelArtistry:**
 
 - YouTube: [youtube.com/@PixelArtistry_](https://www.youtube.com/@PixelArtistry_)
-- FutureFrames newsletter: [go.pixel-artistry.com/newsletter](https://go.pixel-artistry.com/newsletter)
-- Workflow Pack waitlist: [go.pixel-artistry.com/Trellis2WorkflowPackWaitlist](https://go.pixel-artistry.com/Trellis2WorkflowPackWaitlist)
+- FutureFrames newsletter: [pixel-artistry.com/newsletter](https://pixel-artistry.com/newsletter)
+- Workflow Pack waitlist: [pixel-artistry.com/Trellis2WorkflowPackWaitlist](https://pixel-artistry.com/Trellis2WorkflowPackWaitlist)
 
 ## License
 
